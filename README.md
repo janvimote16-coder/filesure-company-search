@@ -102,6 +102,13 @@ Bachelor of Information Technology
 
 GitHub: [janvimote16-coder](https://github.com/janvimote16-coder)
 
+## AI Conversation Documentation
+
+The initial project planning and requirements
+discussion for FileSure – Company Search:
+
+[View Project Planning Conversation](https://chatgpt.com/share/6b30a67d-d46c-83ec-b85c-c53985e35654)
+
 ---
 
 *FileSure – Making Company Search Smarter and Simpler.*
